@@ -1,0 +1,13 @@
+%Input
+
+% Reaction is A -> B
+
+Ca0 = 10; %Molarity
+
+K = 10^-5
+
+F = @(t , Ca) -K*Ca;
+
+[t , Ca] = ode45(F, [0 , 500], Ca0);
+
+plot(t , Ca)
